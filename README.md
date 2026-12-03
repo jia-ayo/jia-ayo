@@ -28,8 +28,8 @@ I design, build and ship production web apps, smart contracts and backend system
 | **Toronet** | Software Engineer & Team Lead · 2024–Present | Smart contract deployment infrastructure and an automated contract deployer tool |
 | **Ballotchain** | Technology Lead · 2024–2025 | Backend infrastructure and a CI/CD pipeline on AWS EC2 |
 | **Polkavue** | Blockchain Developer & Team Lead · 2025 | Smart contracts for an open prediction marketplace |
-| **Intercomswitch** | Back-end Developer & Team Lead · 2025–2026 | RESTful APIs with payment and shipping integrations |
-| **BreezyMotion** | Software Developer · 2024–Present | Website architecture, AWS S3 storage and SEO |
+| **Intercomswitch Investment Limited** | Back-end Developer & Team Lead · 2025–2026 | RESTful APIs with payment and shipping integrations |
+| **BreezyMotion** | Software Developer · 2024–2025 | Website architecture, AWS S3 storage and SEO |
 | **Zendmart** | Full Stack Developer · 2023–2025 | Full-stack e-commerce features |
 
 <sub>Also: Fortuna (Solana smart contracts), Radius Bet (full stack), Spazz Metallic (smart contracts), Wedance (intern).</sub>
