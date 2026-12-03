@@ -25,6 +25,7 @@ I design, build and ship production web apps, smart contracts and backend system
 
 | Company | Role | What I delivered |
 |---|---|---|
+| **Pantech Dynamics** | Systems Architect & Head of Engineering · 2026–Present | Boot files, managed Kubernetes, agentic VMs, object storage and KVM orchestration |
 | **Toronet** | Software Engineer & Team Lead · 2024–Present | Smart contract deployment infrastructure and an automated contract deployer tool |
 | **Ballotchain** | Technology Lead · 2024–2025 | Backend infrastructure and a CI/CD pipeline on AWS EC2 |
 | **Polkavue** | Blockchain Developer & Team Lead · 2025 | Smart contracts for an open prediction marketplace |
